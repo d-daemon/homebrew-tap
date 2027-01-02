@@ -6,23 +6,23 @@ class Dotignore < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/d-daemon/dotignore/releases/download/v0.2.0/dotignore-v0.2.0-aarch64-apple-darwin.tar.gz"
-      sha256 "b0f6477fdbff529cefcde6ea39a1102a2fe3abcb7da33968d7cec87e2110c416"
+      url "https://github.com/d-daemon/dotignore/releases/download/v0.3.0/dotignore-v0.3.0-aarch64-apple-darwin.tar.gz"
+      sha256 "09890a24625eb924acbd4007204c2481981cc033b93cb53acbba5dc8813b1f24"
     end
     on_intel do
-      url "https://github.com/d-daemon/dotignore/releases/download/v0.2.0/dotignore-v0.2.0-x86_64-apple-darwin.tar.gz"
-      sha256 "93a6c94ce1049f8d10c761d343978babfe8d6e11f4a461a9efcd6c6ce75c89b5"
+      url "https://github.com/d-daemon/dotignore/releases/download/v0.3.0/dotignore-v0.3.0-x86_64-apple-darwin.tar.gz"
+      sha256 "9f90db0b43c8de963efff3057bd378adc705305b7d71b1e0f07edee4abfd3047"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/d-daemon/dotignore/releases/download/v0.2.0/dotignore-v0.2.0-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "99deaf9a8354984177bbb8d9884ec54e1975ad91365c5a092a94f046e39aeb47"
+      url "https://github.com/d-daemon/dotignore/releases/download/v0.3.0/dotignore-v0.3.0-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "81cbc6d8dff68ea7e0e7ecb992ec3caabc412fd4e2b836bf61eaf34e97a58372"
     end
     on_intel do
-      url "https://github.com/d-daemon/dotignore/releases/download/v0.2.0/dotignore-v0.2.0-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "b2e288e162f17f2d9264b98df5ff61a2c6b57056336dea39042faa1c033a53e2"
+      url "https://github.com/d-daemon/dotignore/releases/download/v0.3.0/dotignore-v0.3.0-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "1a15a8f2d844626fdbcb82a8f18dca5592cb3af4200e4a15571e7cfd2db13a9c"
     end
   end
 
