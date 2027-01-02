@@ -10,4 +10,5 @@ Formulae in `Formula/` are written by each project's release workflow, so change
 
 | Formula | Installs | Source |
 |---|---|---|
+| `dotignore` | `ign` | [d-daemon/dotignore](https://github.com/d-daemon/dotignore) |
 | `gitignore-cli` | `gi` | [d-daemon/gitignore-cli](https://github.com/d-daemon/gitignore-cli) |
